@@ -3,9 +3,9 @@
 <div align="center">
 
 <p>
-  <a href="https://t.me/lineskl"><img src="https://img.shields.io/badge/Telegram-@lineskl-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:lineskl.aliar@gmail.com"><img src="https://img.shields.io/badge/Gmail-lineskl.aliar-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <img src="https://img.shields.io/badge/Location-Almaty,%20KZ-1E7BFF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Almaty" />
+  <a href="https://t.me/lineskl"><img src="https://img.shields.io/badge/-@lineskl-2454E4?style=for-the-badge&logo=telegram&logoColor=84E4FC&labelColor=06102E" alt="Telegram" /></a>
+  <a href="mailto:lineskl.aliar@gmail.com"><img src="https://img.shields.io/badge/-Gmail-2454E4?style=for-the-badge&logo=gmail&logoColor=84E4FC&labelColor=06102E" alt="Gmail" /></a>
+  <img src="https://img.shields.io/badge/-Almaty,%20KZ-2454E4?style=for-the-badge&logo=googlemaps&logoColor=84E4FC&labelColor=06102E" alt="Almaty" />
 </p>
 
 </div>
@@ -37,33 +37,33 @@
     <td width="50%" valign="top">
       <b><a href="https://github.com/BAITC-Hacks/hack-aa7e8423-grimstack">GrimStack</a></b> · 🥉 HackAlem AI<br>
       <sub>Автозаказ поставщикам по выгрузкам 1С: очистка истории продаж, прогноз спроса с сезонностью и трендом, объяснение каждой цифры, сценарий «что если», выгрузка в 1С. Бэктест на 6 точках — по Systeme Electric ошибка на 16,6 % ниже метода среднего.</sub><br><br>
-      <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/-pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
-      <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/-FastAPI-06102E?style=flat-square&logo=fastapi&logoColor=84E4FC" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/-React-06102E?style=flat-square&logo=react&logoColor=84E4FC" alt="React" />
+      <img src="https://img.shields.io/badge/-pandas-06102E?style=flat-square&logo=pandas&logoColor=84E4FC" alt="pandas" />
+      <img src="https://img.shields.io/badge/-Docker-06102E?style=flat-square&logo=docker&logoColor=84E4FC" alt="Docker" />
     </td>
     <td width="50%" valign="top">
       <b><a href="https://github.com/LINESKL/sudo_rm_rf_datathon_26">Observer</a></b> · Datathon 2026<br>
       <sub>Локальный AI-сервис: по записи камеры кассы находит признаки нарушений кассовой дисциплины и показывает тип, таймкод, кадры-доказательства и норму РК. Без облачных AI-сервисов.</sub><br><br>
-      <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/-Computer%20Vision-555555?style=flat-square" alt="Computer Vision" />
+      <img src="https://img.shields.io/badge/-TypeScript-06102E?style=flat-square&logo=typescript&logoColor=84E4FC" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/-React-06102E?style=flat-square&logo=react&logoColor=84E4FC" alt="React" />
+      <img src="https://img.shields.io/badge/-Computer%20Vision-06102E?style=flat-square" alt="Computer Vision" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/S-NOWNUM-B/app.Anchorkeep">Anchorkeep</a></b><br>
       <sub>Офлайн-сейф для паролей и заметок на Android и Windows: Argon2id + AES-256-GCM, без сервера и регистрации. Хеш и версия каждого бэкапа заверяются в Solana — подмену или откат на старый файл видно при импорте.</sub><br><br>
-      <img src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-      <img src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-      <img src="https://img.shields.io/badge/-Solana-9945FF?style=flat-square&logo=solana&logoColor=white" alt="Solana" />
-      <img src="https://img.shields.io/badge/-Anchor-555555?style=flat-square" alt="Anchor" />
+      <img src="https://img.shields.io/badge/-Flutter-06102E?style=flat-square&logo=flutter&logoColor=84E4FC" alt="Flutter" />
+      <img src="https://img.shields.io/badge/-Rust-06102E?style=flat-square&logo=rust&logoColor=84E4FC" alt="Rust" />
+      <img src="https://img.shields.io/badge/-Solana-06102E?style=flat-square&logo=solana&logoColor=84E4FC" alt="Solana" />
+      <img src="https://img.shields.io/badge/-Anchor-06102E?style=flat-square" alt="Anchor" />
     </td>
     <td width="50%" valign="top">
       <b><a href="https://github.com/LINESKL/Fitness-Planner">Fitness Planner</a></b><br>
       <sub>Дневник силовых тренировок для Android и iOS: подходы и веса, прошлый результат перед упражнением, графики прогресса.</sub><br><br>
-      <img src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-      <img src="https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+      <img src="https://img.shields.io/badge/-Flutter-06102E?style=flat-square&logo=flutter&logoColor=84E4FC" alt="Flutter" />
+      <img src="https://img.shields.io/badge/-Dart-06102E?style=flat-square&logo=dart&logoColor=84E4FC" alt="Dart" />
     </td>
   </tr>
 </table>
@@ -75,19 +75,19 @@
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="20%"><b>Languages</b><br><br><img src="https://skillicons.dev/icons?i=python,java,ts" alt="Languages" /></td>
-    <td align="center" width="20%"><b>Backend</b><br><br><img src="https://skillicons.dev/icons?i=fastapi,spring,django" alt="Backend" /></td>
-    <td align="center" width="20%"><b>Data</b><br><br><img src="https://skillicons.dev/icons?i=postgres,redis,kafka" alt="Data" /></td>
+    <td align="center" valign="top" width="33%"><b>Languages</b><br><br><img src="https://skillicons.dev/icons?i=python" height="32" alt="python" /> <img src="https://skillicons.dev/icons?i=java" height="32" alt="java" /> <img src="https://skillicons.dev/icons?i=ts" height="32" alt="ts" /></td>
+    <td align="center" valign="top" width="33%"><b>Backend</b><br><br><img src="https://skillicons.dev/icons?i=fastapi" height="32" alt="fastapi" /> <img src="https://skillicons.dev/icons?i=spring" height="32" alt="spring" /> <img src="https://skillicons.dev/icons?i=django" height="32" alt="django" /></td>
+    <td align="center" valign="top" width="33%"><b>Data</b><br><br><img src="https://skillicons.dev/icons?i=postgres" height="32" alt="postgres" /> <img src="https://skillicons.dev/icons?i=redis" height="32" alt="redis" /> <img src="https://skillicons.dev/icons?i=kafka" height="32" alt="kafka" /></td>
   </tr>
   <tr>
-    <td align="center" width="20%"><b>Frontend</b><br><br><img src="https://skillicons.dev/icons?i=react,vue,nuxtjs,tailwind" alt="Frontend" /></td>
-    <td align="center" width="20%"><b>Infrastructure</b><br><br><img src="https://skillicons.dev/icons?i=docker,jenkins,nginx,cloudflare" alt="Infrastructure" /></td>
-    <td align="center" width="20%"><b>Tools</b><br><br><img src="https://skillicons.dev/icons?i=grafana,postman,firebase,git,github" alt="Tools" /></td>
+    <td align="center" valign="top" width="33%"><b>Frontend</b><br><br><img src="https://skillicons.dev/icons?i=react" height="32" alt="react" /> <img src="https://skillicons.dev/icons?i=vue" height="32" alt="vue" /> <img src="https://skillicons.dev/icons?i=nuxtjs" height="32" alt="nuxtjs" /></td>
+    <td align="center" valign="top" width="33%"><b>Infrastructure</b><br><br><img src="https://skillicons.dev/icons?i=docker" height="32" alt="docker" /> <img src="https://skillicons.dev/icons?i=jenkins" height="32" alt="jenkins" /> <img src="https://skillicons.dev/icons?i=nginx" height="32" alt="nginx" /></td>
+    <td align="center" valign="top" width="33%"><b>Cloud & Ops</b><br><br><img src="https://skillicons.dev/icons?i=cloudflare" height="32" alt="cloudflare" /> <img src="https://skillicons.dev/icons?i=grafana" height="32" alt="grafana" /> <img src="https://skillicons.dev/icons?i=git" height="32" alt="git" /></td>
   </tr>
   <tr>
-    <td align="center" width="20%"><b>AI & Data</b><br><br><img src="assets/icon-pandas.svg" width="48" alt="pandas" /> <img src="assets/icon-numpy.svg" width="48" alt="NumPy" /> <img src="https://skillicons.dev/icons?i=opencv" width="48" alt="OpenCV" /> <img src="assets/icon-ollama.svg" width="48" alt="Ollama" /></td>
-    <td align="center" width="20%"><b>Mobile</b><br><br><img src="https://skillicons.dev/icons?i=flutter,dart" alt="Mobile" /></td>
-    <td align="center" width="20%"><b>Web3</b><br><br><img src="https://skillicons.dev/icons?i=rust" alt="Web3" /></td>
+    <td align="center" valign="top" width="33%"><b>AI & Data</b><br><br><img src="assets/icon-pandas.svg" height="32" alt="pandas" /> <img src="https://skillicons.dev/icons?i=opencv" height="32" alt="opencv" /> <img src="assets/icon-ollama.svg" height="32" alt="ollama" /></td>
+    <td align="center" valign="top" width="33%"><b>Mobile</b><br><br><img src="https://skillicons.dev/icons?i=flutter" height="32" alt="flutter" /> <img src="https://skillicons.dev/icons?i=dart" height="32" alt="dart" /> <img src="https://skillicons.dev/icons?i=firebase" height="32" alt="firebase" /></td>
+    <td align="center" valign="top" width="33%"><b>Web3</b><br><br><img src="https://skillicons.dev/icons?i=rust" height="32" alt="rust" /></td>
   </tr>
 </table>
 </div>
@@ -96,7 +96,7 @@
 
 ## Опыт
 
-**ТОО «GMS Construction» — Full-Stack / DevOps Developer** · `Май 2026 — н.в.`
+**ТОО «GMS Construction» — Full-Stack / DevOps Developer** <br> <sub>Май 2026 — н.в.</sub>
 
 <details>
 <summary>Enterprise ERP для строительной компании — продукт + инфраструктура</summary>
@@ -111,7 +111,7 @@
 
 </details>
 
-**MVP Volleyball Academy — Backend / DevOps Developer** · `2026 — Май 2026`
+**MVP Volleyball Academy — Backend / DevOps Developer** <br> <sub>2026 — Май 2026</sub>
 
 <details>
 <summary>SSOT-архитектура, синхронизация данных, конкурентность</summary>
@@ -126,7 +126,7 @@
 
 </details>
 
-**АРРФР — Full-Stack Developer** · `2024 — 2025`
+**АРРФР — Full-Stack Developer** <br> <sub>2024 — 2025</sub>
 
 <details>
 <summary>CRM + Helpdesk на Django / Nuxt.js, real-time, интеграции</summary>
@@ -181,8 +181,8 @@
 <b>Открыт к нетворкингу, техническим консультациям и интересным full-stack / DevOps-проектам</b>
 
 <p>
-  <a href="https://t.me/lineskl"><img src="https://img.shields.io/badge/Telegram-@lineskl-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:lineskl.aliar@gmail.com"><img src="https://img.shields.io/badge/Gmail-write%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://t.me/lineskl"><img src="https://img.shields.io/badge/-@lineskl-2454E4?style=for-the-badge&logo=telegram&logoColor=84E4FC&labelColor=06102E" alt="Telegram" /></a>
+  <a href="mailto:lineskl.aliar@gmail.com"><img src="https://img.shields.io/badge/-Gmail-2454E4?style=for-the-badge&logo=gmail&logoColor=84E4FC&labelColor=06102E" alt="Gmail" /></a>
 </p>
 
 <sub>«Тони Старк собрал мини-реактор, сидя в яме… Чем я хуже?» — SNOWNUMB</sub>

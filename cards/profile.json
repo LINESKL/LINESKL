@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "LINESKL",
-  "seed": "#1E7BFF",
+  "seed": "#6CE4FC",
   "seedFromAvatar": false,
-  "scheme": "tonalSpot",
+  "scheme": "fidelity",
   "motion": true,
   "iconFill": true,
   "order": ["stats"],
