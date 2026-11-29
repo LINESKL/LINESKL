@@ -1,5 +1,5 @@
 {
- "key": "625c65cc",
+ "key": "515a389e",
  "stars": 0,
  "contributions": 4555,
  "repos": 11,
@@ -131,20 +131,36 @@
   {
    "name": "solana-course",
    "url": "https://github.com/LINESKL/solana-course",
-   "text": "Solana course: weeks 1-7 (Rust, native program, Anchor, PDA, Token-2022)",
+   "text": "Задания курса Solana: CLI на Rust, программы на native Rust и Anchor, PDA, Token-2022 и DeFi-vault. Всё задеплоено в devnet.",
    "fork": false,
    "stars": 0,
    "language": "Rust",
-   "topics": []
+   "topics": [
+    "anchor",
+    "blockchain",
+    "defi",
+    "rust",
+    "solana",
+    "token-2022",
+    "web3"
+   ]
   },
   {
    "name": "sudo_rm_rf_datathon_26",
    "url": "https://github.com/LINESKL/sudo_rm_rf_datathon_26",
-   "text": "",
+   "text": "Observer — локальный AI-сервис с Datathon 2026: находит нарушения кассовой дисциплины на видео с камеры кассы и показывает таймкод, кадры и норму РК.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
-   "topics": []
+   "topics": [
+    "computer-vision",
+    "fastapi",
+    "hackathon",
+    "react",
+    "typescript",
+    "vllm",
+    "vlm"
+   ]
   },
   {
    "name": "hack-aa7e8423-grimstack",
@@ -160,38 +176,69 @@
   {
    "name": "solana-course",
    "url": "https://github.com/LINESKL/solana-course",
-   "text": "Solana course: weeks 1-7 (Rust, native program, Anchor, PDA, Token-2022)",
+   "text": "Задания курса Solana: CLI на Rust, программы на native Rust и Anchor, PDA, Token-2022 и DeFi-vault. Всё задеплоено в devnet.",
    "fork": false,
    "stars": 0,
    "language": "Rust",
-   "topics": []
+   "topics": [
+    "anchor",
+    "blockchain",
+    "defi",
+    "rust",
+    "solana",
+    "token-2022",
+    "web3"
+   ]
   },
   {
    "name": "sudo_rm_rf_datathon_26",
    "url": "https://github.com/LINESKL/sudo_rm_rf_datathon_26",
-   "text": "",
+   "text": "Observer — локальный AI-сервис с Datathon 2026: находит нарушения кассовой дисциплины на видео с камеры кассы и показывает таймкод, кадры и норму РК.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
-   "topics": []
+   "topics": [
+    "computer-vision",
+    "fastapi",
+    "hackathon",
+    "react",
+    "typescript",
+    "vllm",
+    "vlm"
+   ]
   },
   {
    "name": "Fitness-Planner",
    "url": "https://github.com/LINESKL/Fitness-Planner",
-   "text": "",
+   "text": "Дневник силовых тренировок на Flutter: программа-сплит, прошлый результат в каждом подходе, прогресс, синхронизация с Firebase и офлайн-режим.",
    "fork": false,
    "stars": 0,
    "language": "Dart",
-   "topics": []
+   "topics": [
+    "android",
+    "dart",
+    "firebase",
+    "fitness",
+    "flutter",
+    "hive",
+    "ios",
+    "openstreetmap",
+    "riverpod",
+    "workout-tracker"
+   ]
   },
   {
    "name": "job-queue-pet-project",
    "url": "https://github.com/LINESKL/job-queue-pet-project",
-   "text": "",
+   "text": "Заготовка pet-проекта очереди фоновых задач на FastAPI.",
    "fork": false,
    "stars": 0,
    "language": "Python",
-   "topics": []
+   "topics": [
+    "fastapi",
+    "python",
+    "task-queue"
+   ]
   },
   {
    "name": "Advanced_JS",
@@ -224,16 +271,20 @@
   {
    "name": "widget",
    "url": "https://github.com/LINESKL/widget",
-   "text": "",
+   "text": "Встраиваемый виджет заявок для сайтов с панелью обработки на Django. Форк AlmaURepos/widget.",
    "fork": true,
    "stars": 0,
    "language": "Python",
-   "topics": []
+   "topics": [
+    "django",
+    "docker",
+    "widget"
+   ]
   },
   {
    "name": "LINESKL",
    "url": "https://github.com/LINESKL/LINESKL",
-   "text": "",
+   "text": "Профиль: о себе, достижения и избранные проекты.",
    "fork": false,
    "stars": 0,
    "language": null,
@@ -242,29 +293,51 @@
   {
    "name": "Road-Map-Project",
    "url": "https://github.com/LINESKL/Road-Map-Project",
-   "text": "",
+   "text": "RoadMap — платформа персональных учебных маршрутов: API на Django и MongoDB, веб на Vue с интерактивными роадмапами, мобильное приложение на React Native.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
-   "topics": []
+   "topics": [
+    "django",
+    "education",
+    "mongodb",
+    "react-native",
+    "vue"
+   ]
   },
   {
    "name": "Mini-Fullstack-Tasks",
    "url": "https://github.com/LINESKL/Mini-Fullstack-Tasks",
-   "text": "",
+   "text": "10 мини-проектов на Next.js и FastAPI: to-do, блог, погода, сокращатель ссылок, опросы в реальном времени, галерея, гостевая книга, фильтр товаров, авторизация, микроблог.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
-   "topics": []
+   "topics": [
+    "fastapi",
+    "fullstack",
+    "nextjs",
+    "tailwindcss",
+    "typescript"
+   ]
   },
   {
    "name": "FastAPI-Practice",
    "url": "https://github.com/LINESKL/FastAPI-Practice",
-   "text": "Nurkanat Aliar Practice FastAPI",
+   "text": "19 практических заданий по FastAPI: JWT и RBAC, хеширование паролей, пагинация, тесты, Docker, Celery, Redis, WebSocket, Alembic, CI/CD, rate limiting, логирование, Swagger.",
    "fork": false,
    "stars": 0,
    "language": "Python",
-   "topics": []
+   "topics": [
+    "alembic",
+    "celery",
+    "docker",
+    "fastapi",
+    "jwt",
+    "python",
+    "rbac",
+    "redis",
+    "websocket"
+   ]
   }
  ]
 }
