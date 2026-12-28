@@ -52,6 +52,24 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <b><a href="https://github.com/GrimStack-Education/spotWave">SpotWave</a></b> · командный проект<br>
+      <sub>Поиск компании и событий рядом: живая карта, сообщества с чатом в реальном времени, чек-ины, отзывы и рейтинг доверия. Монорепозиторий: API, веб-клиент и админка для бизнеса.</sub><br><br>
+      <img src="https://img.shields.io/badge/-NestJS-06102E?style=flat-square&logo=nestjs&logoColor=84E4FC" alt="NestJS" />
+      <img src="https://img.shields.io/badge/-Next.js-06102E?style=flat-square&logo=nextdotjs&logoColor=84E4FC" alt="Next.js" />
+      <img src="https://img.shields.io/badge/-Prisma-06102E?style=flat-square&logo=prisma&logoColor=84E4FC" alt="Prisma" />
+      <img src="https://img.shields.io/badge/-PostgreSQL-06102E?style=flat-square&logo=postgresql&logoColor=84E4FC" alt="PostgreSQL" />
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/GrimStack-Education/stackScout">StackScout</a></b> · командный проект<br>
+      <sub>Анализ open-source библиотек: собирает данные из npm, PyPI, Maven Central, NuGet и Docker Hub, проверяет уязвимости и лицензии, считает оценку «здоровья» зависимости.</sub><br><br>
+      <img src="https://img.shields.io/badge/-Java-06102E?style=flat-square&logo=openjdk&logoColor=84E4FC" alt="Java" />
+      <img src="https://img.shields.io/badge/-Spring%20Boot-06102E?style=flat-square&logo=springboot&logoColor=84E4FC" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/-RabbitMQ-06102E?style=flat-square&logo=rabbitmq&logoColor=84E4FC" alt="RabbitMQ" />
+      <img src="https://img.shields.io/badge/-Prometheus-06102E?style=flat-square&logo=prometheus&logoColor=84E4FC" alt="Prometheus" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <b><a href="https://github.com/S-NOWNUM-B/app.Anchorkeep">Anchorkeep</a></b><br>
       <sub>Офлайн-сейф для паролей и заметок на Android и Windows: Argon2id + AES-256-GCM, без сервера и регистрации. Хеш и версия каждого бэкапа заверяются в Solana — подмену или откат на старый файл видно при импорте.</sub><br><br>
       <img src="https://img.shields.io/badge/-Flutter-06102E?style=flat-square&logo=flutter&logoColor=84E4FC" alt="Flutter" />
@@ -75,19 +93,24 @@
 <div align="center">
 <table>
   <tr>
-    <td align="center" valign="top" width="33%"><b>Languages</b><br><br><img src="https://skillicons.dev/icons?i=python" height="32" alt="python" /> <img src="https://skillicons.dev/icons?i=java" height="32" alt="java" /> <img src="https://skillicons.dev/icons?i=ts" height="32" alt="ts" /></td>
-    <td align="center" valign="top" width="33%"><b>Backend</b><br><br><img src="https://skillicons.dev/icons?i=fastapi" height="32" alt="fastapi" /> <img src="https://skillicons.dev/icons?i=spring" height="32" alt="spring" /> <img src="https://skillicons.dev/icons?i=django" height="32" alt="django" /></td>
-    <td align="center" valign="top" width="33%"><b>Data</b><br><br><img src="https://skillicons.dev/icons?i=postgres" height="32" alt="postgres" /> <img src="https://skillicons.dev/icons?i=redis" height="32" alt="redis" /> <img src="https://skillicons.dev/icons?i=kafka" height="32" alt="kafka" /></td>
+    <td align="center" valign="top" width="33%"><b>Languages</b><br><br><img src="https://skillicons.dev/icons?i=python" height="32" alt="python" /> <img src="https://skillicons.dev/icons?i=java" height="32" alt="java" /> <img src="https://skillicons.dev/icons?i=kotlin" height="32" alt="kotlin" /> <img src="https://skillicons.dev/icons?i=ts" height="32" alt="ts" /> <img src="https://skillicons.dev/icons?i=js" height="32" alt="js" /></td>
+    <td align="center" valign="top" width="33%"><b>Backend</b><br><br><img src="https://skillicons.dev/icons?i=fastapi" height="32" alt="fastapi" /> <img src="https://skillicons.dev/icons?i=spring" height="32" alt="spring" /> <img src="https://skillicons.dev/icons?i=django" height="32" alt="django" /> <img src="https://skillicons.dev/icons?i=nestjs" height="32" alt="nestjs" /> <img src="https://skillicons.dev/icons?i=ktor" height="32" alt="ktor" /></td>
+    <td align="center" valign="top" width="33%"><b>Frontend</b><br><br><img src="https://skillicons.dev/icons?i=react" height="32" alt="react" /> <img src="https://skillicons.dev/icons?i=nextjs" height="32" alt="nextjs" /> <img src="https://skillicons.dev/icons?i=vue" height="32" alt="vue" /> <img src="https://skillicons.dev/icons?i=nuxtjs" height="32" alt="nuxtjs" /> <img src="https://skillicons.dev/icons?i=tailwind" height="32" alt="tailwind" /></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%"><b>Frontend</b><br><br><img src="https://skillicons.dev/icons?i=react" height="32" alt="react" /> <img src="https://skillicons.dev/icons?i=vue" height="32" alt="vue" /> <img src="https://skillicons.dev/icons?i=nuxtjs" height="32" alt="nuxtjs" /></td>
-    <td align="center" valign="top" width="33%"><b>Infrastructure</b><br><br><img src="https://skillicons.dev/icons?i=docker" height="32" alt="docker" /> <img src="https://skillicons.dev/icons?i=jenkins" height="32" alt="jenkins" /> <img src="https://skillicons.dev/icons?i=nginx" height="32" alt="nginx" /></td>
-    <td align="center" valign="top" width="33%"><b>Cloud & Ops</b><br><br><img src="https://skillicons.dev/icons?i=cloudflare" height="32" alt="cloudflare" /> <img src="https://skillicons.dev/icons?i=grafana" height="32" alt="grafana" /> <img src="https://skillicons.dev/icons?i=git" height="32" alt="git" /></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="33%"><b>AI & Data</b><br><br><img src="assets/icon-pandas.svg" height="32" alt="pandas" /> <img src="https://skillicons.dev/icons?i=opencv" height="32" alt="opencv" /> <img src="assets/icon-ollama.svg" height="32" alt="ollama" /></td>
+    <td align="center" valign="top" width="33%"><b>Data</b><br><br><img src="https://skillicons.dev/icons?i=postgres" height="32" alt="postgres" /> <img src="https://skillicons.dev/icons?i=redis" height="32" alt="redis" /> <img src="https://skillicons.dev/icons?i=mongodb" height="32" alt="mongodb" /> <img src="https://skillicons.dev/icons?i=prisma" height="32" alt="prisma" /></td>
+    <td align="center" valign="top" width="33%"><b>Messaging</b><br><br><img src="https://skillicons.dev/icons?i=kafka" height="32" alt="kafka" /> <img src="https://skillicons.dev/icons?i=rabbitmq" height="32" alt="rabbitmq" /></td>
     <td align="center" valign="top" width="33%"><b>Mobile</b><br><br><img src="https://skillicons.dev/icons?i=flutter" height="32" alt="flutter" /> <img src="https://skillicons.dev/icons?i=dart" height="32" alt="dart" /> <img src="https://skillicons.dev/icons?i=firebase" height="32" alt="firebase" /></td>
-    <td align="center" valign="top" width="33%"><b>Web3</b><br><br><img src="https://skillicons.dev/icons?i=rust" height="32" alt="rust" /></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><b>Infrastructure</b><br><br><img src="https://skillicons.dev/icons?i=docker" height="32" alt="docker" /> <img src="https://skillicons.dev/icons?i=jenkins" height="32" alt="jenkins" /> <img src="https://skillicons.dev/icons?i=githubactions" height="32" alt="githubactions" /> <img src="https://skillicons.dev/icons?i=nginx" height="32" alt="nginx" /> <img src="https://skillicons.dev/icons?i=cloudflare" height="32" alt="cloudflare" /></td>
+    <td align="center" valign="top" width="33%"><b>Monitoring</b><br><br><img src="https://skillicons.dev/icons?i=prometheus" height="32" alt="prometheus" /> <img src="https://skillicons.dev/icons?i=grafana" height="32" alt="grafana" /></td>
+    <td align="center" valign="top" width="33%"><b>Testing</b><br><br><img src="assets/icon-pytest.svg" height="32" alt="pytest" /> <img src="https://skillicons.dev/icons?i=jest" height="32" alt="jest" /> <img src="https://skillicons.dev/icons?i=vitest" height="32" alt="vitest" /> <img src="assets/icon-playwright.svg" height="32" alt="playwright" /></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><b>AI & Data</b><br><br><img src="assets/icon-pandas.svg" height="32" alt="pandas" /> <img src="assets/icon-numpy.svg" height="32" alt="numpy" /> <img src="https://skillicons.dev/icons?i=opencv" height="32" alt="opencv" /> <img src="assets/icon-ollama.svg" height="32" alt="ollama" /></td>
+    <td align="center" valign="top" width="33%"><b>Web3</b><br><br><img src="https://skillicons.dev/icons?i=rust" height="32" alt="rust" /> <img src="assets/icon-solana.svg" height="32" alt="solana" /></td>
+    <td align="center" valign="top" width="33%"><b>Tools</b><br><br><img src="https://skillicons.dev/icons?i=git" height="32" alt="git" /> <img src="https://skillicons.dev/icons?i=github" height="32" alt="github" /> <img src="https://skillicons.dev/icons?i=gitlab" height="32" alt="gitlab" /> <img src="https://skillicons.dev/icons?i=postman" height="32" alt="postman" /> <img src="https://skillicons.dev/icons?i=vite" height="32" alt="vite" /></td>
   </tr>
 </table>
 </div>
